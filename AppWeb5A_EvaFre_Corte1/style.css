@@ -1,0 +1,41 @@
+body {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+header {
+    background-color: #006633;
+    color: white;
+    padding: 10px;
+}
+
+nav {
+    background-color: #CC9900;
+    padding: 5px;
+}
+
+section {
+    border: 1px solid black;
+    margin: 10px;
+    padding: 10px;
+}
+
+input, select {
+    margin-bottom: 5px;
+}
+
+button {
+    background: #006633;
+    color: white;
+}
+
+.galeria {
+    border: 1px dashed gray;
+    padding: 5px;
+}
+
+.producto-card {
+    border: 1px solid #CC9900;
+    margin: 5px;
+    padding: 5px;
+}

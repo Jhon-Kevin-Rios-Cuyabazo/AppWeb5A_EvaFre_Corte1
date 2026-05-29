@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es-EC">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalogo Agropecuario UTEQ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Feria Agropecuaria UTEQ</h1>
+        <nav aria-label="Principal">
+            <a href="#">Inicio</a> 
+        </nav>
+    </header>
+
+    <main>
+        <section id="registro">
+            <h2>Registrar Producto</h2>
+            <form id="formulario-producto">
+                <div>
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" required minlength="3">
+                </div>
+
+                <div>
+                    <label for="categoria">Categoria:</label>
+                    <select id="categoria" required>
+                        <option value="">Seleccione...</option>
+                        <option value="frutas">Frutas</option>
+                        <option value="hortalizas">Hortalizas</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="precio">Precio:</label>
+                    <input type="number" id="precio" min="0" required>
+                </div>
+
+                <button type="submit">Agregar</button>
+            </form>
+        </section>
+
+        <section id="catalogo">
+            <h2>Catalogo</h2>
+            
+            <div class="buscador">
+                <input type="text" id="buscar" placeholder="Buscar...">
+            </div>
+
+            <p>Productos: <span id="contador">0</span></p>
+
+            <div id="galeria-productos" class="galeria">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 UTEQ</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
